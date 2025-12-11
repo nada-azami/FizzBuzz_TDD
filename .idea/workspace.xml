@@ -58,6 +58,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Gradle.FizzBuzzTest.de_15_retourne_FizzBuzz.executor": "Run",
     "Gradle.FizzBuzzTest.de_1_retourne_1.executor": "Run",
     "Gradle.FizzBuzzTest.de_3_retourne_Fizz.executor": "Run",
     "Gradle.FizzBuzzTest.de_5_retourne_Buzz.executor": "Run",
@@ -80,7 +81,31 @@
       <recent name="" />
     </key>
   </component>
-  <component name="RunManager" selected="Gradle.FizzBuzzTest.de_5_retourne_Buzz">
+  <component name="RunManager" selected="Gradle.FizzBuzzTest.de_15_retourne_FizzBuzz">
+    <configuration name="FizzBuzzTest.de_15_retourne_FizzBuzz" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;fizzBuzz.FizzBuzzTest.de_15_retourne_FizzBuzz&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
     <configuration name="FizzBuzzTest.de_1_retourne_1" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -179,6 +204,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.FizzBuzzTest.de_15_retourne_FizzBuzz" />
         <item itemvalue="Gradle.FizzBuzzTest.de_5_retourne_Buzz" />
         <item itemvalue="Gradle.FizzBuzzTest.de_3_retourne_Fizz" />
         <item itemvalue="Gradle.FizzBuzzTest.de_1_retourne_1" />

@@ -17,5 +17,9 @@ public class FizzBuzzTest {// FizzBuzzTest.java
     public void de_5_retourne_Buzz() {
         assertThat(FizzBuzz.de(5)).isEqualTo("Buzz");
     }
+    @Test
+    public void de_15_retourne_FizzBuzz() {
+        assertThat(FizzBuzz.de(15)).isEqualTo("FizzBuzz");
+    }
     }
 
